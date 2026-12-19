@@ -134,8 +134,8 @@ instead of writing to the `notifications` table.
 
 ## AI usage
 
-This project was built with AI assistance from **Muse Spark** (Meta's Muse
-agent): scaffolding, implementation, tests and documentation were generated
+This project was built with AI assistance: 
+scaffolding, implementation, tests and documentation were generated
 with the assistant and then verified by running the test suite, the
 production frontend build, and the live API end-to-end. Design choices
 (hierarchy model, outbox-style jobs, membership authorization) were reviewed
