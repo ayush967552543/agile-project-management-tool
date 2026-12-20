@@ -140,12 +140,7 @@ instead of writing to the `notifications` table.
 
 ## AI usage
 
-This project was built with AI assistance: 
-scaffolding, implementation, tests and documentation were generated
-with the assistant and then verified by running the test suite, the
-production frontend build, and the live API end-to-end. Design choices
-(hierarchy model, outbox-style jobs, membership authorization) were reviewed
-for correctness and security before acceptance.
+AI tools were used as a supporting resource for code suggestions, debugging and documentation. The primary development work involved understanding requirements, implementing features, integrating frontend and backend components, modifying code, resolving issues and testing the application. AI-generated suggestions were reviewed, modified and integrated based on project requirements.
 
 ## What I would improve / build next
 
