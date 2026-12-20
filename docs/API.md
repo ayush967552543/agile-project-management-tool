@@ -3,6 +3,12 @@
 Base URL (local): `http://localhost:4000`. All bodies are JSON.
 Authenticated routes need `Authorization: Bearer <token>` from register/login.
 Errors return `{ "error": "message" }` with a suitable HTTP status.
+Common statuses: `400` invalid input/enum, `401` missing or bad token,
+`403` authenticated but not allowed (e.g. non-owner delete), `404` not
+found — also returned for projects you are not a member of, so their
+existence is not leaked — and `409` duplicate email on register.
+Quick liveness check (no auth): `curl http://localhost:4000/api/health`
+returns `{"ok":true}`.
 
 ## Auth
 | Method | Path | Body | Response |
