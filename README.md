@@ -35,6 +35,12 @@ Environment variables (backend): `PORT` (default 4000), `DB_PATH`
 (default `backend/data.db`), `JWT_SECRET` (**set a strong value in production**;
 the built-in fallback is for local development only).
 
+Troubleshooting: if the frontend loads but API calls fail, check the backend
+is running (`curl http://localhost:4000/api/health` should return
+`{"ok":true}`) and that Node is 22.5+ — older versions lack `node:sqlite`
+and the backend will not start. To reset demo data, stop the backend,
+delete `backend/data.db`, and re-run `npm run seed`.
+
 ## What you can do
 
 - Register / log in; create projects; invite registered teammates by email
