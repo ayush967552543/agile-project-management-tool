@@ -21,6 +21,15 @@ before(async () => {
 });
 after(() => server.close());
 
+test('health endpoint is public and duplicate registration conflicts', async () => {
+  const health = await call('GET', '/api/health', null, null);
+  assert.equal(health.status, 200);
+  assert.equal(health.body.ok, true);
+  const dup = await call('POST', '/api/auth/register',
+    { name: 'A2', email: 'a@test.dev', password: 'password1' }, null);
+  assert.equal(dup.status, 409);
+});
+
 test('auth rejects bad login and missing token', async () => {
   assert.equal((await call('POST', '/api/auth/login', { email: 'a@test.dev', password: 'wrong' }, null)).status, 401);
   assert.equal((await call('GET', '/api/projects', null, null)).status, 401);
