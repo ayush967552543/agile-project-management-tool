@@ -10,6 +10,12 @@ workflow with hierarchical work tracking:
 - **Storage:** SQLite (via Node's built-in `node:sqlite`, no native build step), foreign keys + cascade deletes
 - **Async workflow:** durable background job queue in SQLite (notifications + project reports) with retries, exponential backoff and dead-lettering
 - **Tests:** Node's built-in test runner against the real API
+  
+## Project Demo & Walkthrough
+
+A walkthrough of the project explaining its features,
+technology stack, workflow and implementation.
+[▶ Watch Project Explanation Video](https://github.com/ayush967552543/agile-project-management-tool/blob/main/Assignment_Video.mp4)
 
 ## Setup
 
